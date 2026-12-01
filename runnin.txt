@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-01 14:59
+last_sync,2026-12-01 15:03
 last_window,3 dni
 last_activity,Lublin Bieganie (2026-11-29)
 
@@ -247,7 +247,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-11-28,32.713463,31.729525,-0.54278183,,42,81,,23400,77,3,
 2026-11-29,34.061317,39.486614,-1.1888046,,42,95,,21960,72,3,
 2026-11-30,33.25991,34.230072,-1.3255348,,45,99,,30420,77,3,
-2026-12-01,32.47736,29.673292,-2.5178223,,45,92,,25440,82,2,
+2026-12-01,33.44202,35.131298,-1.5531616,,45,92,,25440,82,2,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
