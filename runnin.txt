@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-03 23:58
+last_sync,2026-12-04 00:03
 last_window,3 dni
 last_activity,Easy + przebieżki (2026-12-03)
 
@@ -784,6 +784,7 @@ i215951340,2026-11-29T09:00:51,Lublin - Szybka piątka,Run,5050.86,1323,177,188,
 i215951321,2026-11-29T08:35:18,Szybka piątka,Run,2172.12,785,145,168,13,164.69002,7.584137
 i216968417,2026-12-01T15:20:30,Easy + przebieżki,VirtualRun,7319.7,2382,136,153,48,164.24916,
 i216968417,2026-12-01T15:20:30,Easy + przebieżki,VirtualRun,7319.7,2382,136,153,48,164.24916,
+i217961300,2026-12-03T20:10:34,Easy + przebieżki,VirtualRun,6118.42,2019,143,149,40,160.84894,
 i217961300,2026-12-03T20:10:34,Easy + przebieżki,VirtualRun,6118.42,2019,143,149,40,160.84894,
 
 ### intervals
