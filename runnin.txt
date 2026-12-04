@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-04 02:33
+last_sync,2026-12-04 02:38
 last_window,3 dni
 last_activity,Easy + przebieżki (2026-12-03)
 
@@ -250,7 +250,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-12-01,33.60672,36.063152,-1.3884621,,45,92,,25440,82,2,
 2026-12-02,32.81601,31.26235,-1.3557968,,46,103,,25200,79,3,
 2026-12-03,32.985035,32.425526,-1.3238983,,42,98,,28380,92,1,
-2026-12-04,32.208954,28.10897,-1.2927475,,,,,,,,
+2026-12-04,32.208954,28.10897,-1.2927475,,46,,,,,,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
