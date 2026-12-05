@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-05 14:08
+last_sync,2026-12-05 14:13
 last_window,3 dni
 last_activity,Easy (2026-12-04)
 
