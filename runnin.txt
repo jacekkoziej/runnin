@@ -1,8 +1,8 @@
 ### meta
 key,value
-last_sync,2026-12-09 20:33
+last_sync,2026-12-09 20:38
 last_window,3 dni
-last_activity,Easy run + marsz 15% (2026-12-09)
+last_activity,30' easy, 30' 5kmh 15% (2026-12-09)
 
 ### wellness
 date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,sleep_secs,sleep_score,sleep_quality,avg_sleeping_hr
@@ -801,7 +801,7 @@ i219669372,2026-12-07T20:13:35,Siła,WeightTraining,,5719,99,136,27,,
 i220042124,2026-12-08T17:52:14,T 3x9' @4:39 p.2',VirtualRun,10220,3183,153,172,70,162.46294,
 i220042124,2026-12-08T17:52:14,T 3x9' @4:39 p.2',VirtualRun,10220,3183,153,172,70,162.46294,
 i220306221,2026-12-09T11:25:31,Easy run,Run,,24,59,63,,,
-i220543913,2026-12-09T19:27:09,Easy run + marsz 15%,VirtualRun,8634.61,3566,141,154,45,137.549072,
+i220543913,2026-12-09T19:27:09,30' easy, 30' 5kmh 15%,VirtualRun,8634.61,3566,141,154,45,137.549072,
 
 ### intervals
 date,activity_id,interval_id,interval_no,type,distance_m,duration_s,avg_hr,max_hr,avg_cadence_spm,avg_speed_ms,zone,intensity,start_time,end_time,elevation_gain_m,avg_gradient,group_id
