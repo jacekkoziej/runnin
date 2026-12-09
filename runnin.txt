@@ -1,8 +1,8 @@
 ### meta
 key,value
-last_sync,2026-12-09 11:23
+last_sync,2026-12-09 11:28
 last_window,3 dni
-last_activity,T 3x9' @4:39 p.2' (2026-12-08)
+last_activity,Easy run (2026-12-09)
 
 ### wellness
 date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,sleep_secs,sleep_score,sleep_quality,avg_sleeping_hr
@@ -800,9 +800,11 @@ i219669372,2026-12-07T20:13:35,Siła,WeightTraining,,5719,99,136,27,,
 i219669372,2026-12-07T20:13:35,Siła,WeightTraining,,5719,99,136,27,,
 i220042124,2026-12-08T17:52:14,T 3x9' @4:39 p.2',VirtualRun,10220,3183,153,172,70,162.46294,
 i220042124,2026-12-08T17:52:14,T 3x9' @4:39 p.2',VirtualRun,10220,3183,153,172,70,162.46294,
+i220306221,2026-12-09T11:25:31,Easy run,Run,,24,59,63,,,
 
 ### intervals
 date,activity_id,interval_id,interval_no,type,distance_m,duration_s,avg_hr,max_hr,avg_cadence_spm,avg_speed_ms,zone,intensity,start_time,end_time,elevation_gain_m,avg_gradient,group_id
+2026-12-09,i220306221,4657419,1,WORK,,25,58,63,,,1,33,,25,,,25s@58bpm
 2026-12-08,i220042124,3444831,1,WORK,1004.77,360,129,141,154.0389,2.7910278,1,75,,360,,,323s@153bpm80rpm
 2026-12-08,i220042124,9436654,2,WORK,1003.13,329,141,149,160.88754,3.0490274,2,81,360,689,,,323s@153bpm80rpm
 2026-12-08,i220042124,1484558,3,WORK,999.7999,321,144,152,161.49533,3.1146414,2,83,689,1010,,,323s@153bpm80rpm
