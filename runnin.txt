@@ -1,8 +1,8 @@
 ### meta
 key,value
-last_sync,2026-12-14 21:29
+last_sync,2026-12-14 21:33
 last_window,3 dni
-last_activity,Bychawa Bieganie (2026-12-13)
+last_activity,Siła (2026-12-14)
 
 ### wellness
 date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,sleep_secs,sleep_score,sleep_quality,avg_sleeping_hr
@@ -260,7 +260,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-12-11,33.783222,34.597076,0.2331543,,44,75,,27840,78,3,
 2026-12-12,32.98836,29.991442,0.22766876,,48,67,,16980,48,4,
 2026-12-13,34.517975,39.044884,-0.6717644,,45,71,,28942,73,3,
-2026-12-14,33.705826,33.847145,-0.6559601,,46,81,,23820,72,3,
+2026-12-14,33.705826,37.308323,-0.6559601,,46,81,,23820,72,3,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
@@ -810,6 +810,7 @@ i220543913,2026-12-09T19:27:09,30' easy 6:00, 30' 12:00 15%,VirtualRun,8634.61,3
 i220543913,2026-12-09T19:27:09,30' easy 6:00, 30' 12:00 15%,VirtualRun,8634.61,3566,141,154,45,137.549072,
 i222221579,2026-12-13T16:00:54,Bychawa Bieganie,Run,16364.44,5945,155,177,98,163.26066,131.67395
 i222221579,2026-12-13T16:00:54,Bychawa Bieganie,Run,16364.44,5945,155,177,98,163.26066,131.67395
+i222762011,2026-12-14T20:06:21,Siła,WeightTraining,,5013,104,144,26,,
 
 ### intervals
 date,activity_id,interval_id,interval_no,type,distance_m,duration_s,avg_hr,max_hr,avg_cadence_spm,avg_speed_ms,zone,intensity,start_time,end_time,elevation_gain_m,avg_gradient,group_id
