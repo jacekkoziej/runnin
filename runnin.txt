@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-15 23:58
+last_sync,2026-12-16 00:03
 last_window,3 dni
 last_activity,Bieg na bieżni (2026-12-15)
 
@@ -813,6 +813,7 @@ i222221579,2026-12-13T16:00:54,Bychawa Bieganie,Run,16364.44,5945,155,177,98,163
 i222221579,2026-12-13T16:00:54,Bychawa Bieganie,Run,16364.44,5945,155,177,98,163.26066,131.67395
 i222762011,2026-12-14T20:06:21,Siła,WeightTraining,,5013,104,144,26,,
 i222762011,2026-12-14T20:06:21,Siła,WeightTraining,,5013,104,144,26,,
+i223151922,2026-12-15T16:46:35,Bieg na bieżni,VirtualRun,6150,2126,140,153,38,161.49342,
 i223151922,2026-12-15T16:46:35,Bieg na bieżni,VirtualRun,6150,2126,140,153,38,161.49342,
 
 ### intervals
