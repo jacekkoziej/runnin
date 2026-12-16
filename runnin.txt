@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-16 07:43
+last_sync,2026-12-16 07:48
 last_window,3 dni
 last_activity,Bieg na bieżni (2026-12-15)
 
@@ -262,7 +262,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-12-13,34.517975,39.044884,-0.6717644,,45,71,,28942,73,3,
 2026-12-14,33.705826,37.308323,-0.6559601,,46,81,,23820,72,3,
 2026-12-15,33.80686,37.400402,-1.3934326,,44,72,,26340,77,3,
-2026-12-16,33.011444,32.42158,-2.4194221,,46,,,,,,
+2026-12-16,33.011444,32.42158,-2.4194221,,46,71,,,,,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
