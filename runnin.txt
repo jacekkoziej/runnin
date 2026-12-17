@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-17 23:58
+last_sync,2026-12-18 00:03
 last_window,3 dni
 last_activity,Siła (2026-12-17)
 
@@ -821,6 +821,8 @@ i223583921,2026-12-16T16:54:51,Bieg na bieżni,VirtualRun,5130,2360,134,146,24,1
 i223583921,2026-12-16T16:54:51,20' easy, 20' 15% 4,9kmh,VirtualRun,5130,2360,134,146,24,133.76102,
 i224020742,2026-12-17T14:47:33,Bieg na bieżni,VirtualRun,4111.29,1372,137,145,26,161.16594,
 i224189575,2026-12-17T20:11:59,Siła,WeightTraining,,5231,104,141,29,,
+i224189575,2026-12-17T20:11:59,Siła,WeightTraining,,5231,104,141,29,,
+i224020742,2026-12-17T14:47:33,Bieg na bieżni,VirtualRun,4111.29,1372,137,145,26,161.16594,
 
 ### intervals
 date,activity_id,interval_id,interval_no,type,distance_m,duration_s,avg_hr,max_hr,avg_cadence_spm,avg_speed_ms,zone,intensity,start_time,end_time,elevation_gain_m,avg_gradient,group_id
