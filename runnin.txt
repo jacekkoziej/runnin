@@ -1,8 +1,8 @@
 ### meta
 key,value
-last_sync,2026-12-17 21:39
+last_sync,2026-12-17 21:43
 last_window,3 dni
-last_activity,Bieg na bieżni (2026-12-17)
+last_activity,Siła (2026-12-17)
 
 ### wellness
 date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,sleep_secs,sleep_score,sleep_quality,avg_sleeping_hr
@@ -263,7 +263,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-12-14,33.705826,37.308323,-0.6559601,,46,81,,23820,72,3,
 2026-12-15,33.80686,37.400402,-1.3934326,,44,72,,26340,77,3,
 2026-12-16,33.576122,35.616512,-1.854744,,45,71,,29460,83,2,
-2026-12-17,33.39787,34.33634,-1.1993675,,43,76,,26820,84,2,
+2026-12-17,33.39787,38.196884,-1.1993675,,43,76,,26820,84,2,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
@@ -820,6 +820,7 @@ i223151922,2026-12-15T16:46:35,Bieg na bieżni,VirtualRun,6150,2126,140,153,38,1
 i223583921,2026-12-16T16:54:51,Bieg na bieżni,VirtualRun,5130,2360,134,146,24,133.76102,
 i223583921,2026-12-16T16:54:51,20' easy, 20' 15% 4,9kmh,VirtualRun,5130,2360,134,146,24,133.76102,
 i224020742,2026-12-17T14:47:33,Bieg na bieżni,VirtualRun,4111.29,1372,137,145,26,161.16594,
+i224189575,2026-12-17T20:11:59,Siła,WeightTraining,,5231,104,141,29,,
 
 ### intervals
 date,activity_id,interval_id,interval_no,type,distance_m,duration_s,avg_hr,max_hr,avg_cadence_spm,avg_speed_ms,zone,intensity,start_time,end_time,elevation_gain_m,avg_gradient,group_id
