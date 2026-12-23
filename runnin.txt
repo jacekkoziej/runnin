@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-23 02:18
+last_sync,2026-12-23 02:23
 last_window,3 dni
 last_activity,tempo 5x5' (2026-12-22)
 
@@ -269,7 +269,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-12-20,33.35423,37.662663,-1.1637459,,44,74,,24240,72,3,
 2026-12-21,32.56946,35.444492,-1.136364,,42,90,,26460,82,2,
 2026-12-22,33.14427,38.314007,-0.66259,,43,80,,30780,82,2,
-2026-12-23,32.364445,33.213566,-1.2116776,,,,,,,,
+2026-12-23,32.364445,33.213566,-1.2116776,,46,,,,,,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
