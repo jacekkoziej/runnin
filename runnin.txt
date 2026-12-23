@@ -1,8 +1,8 @@
 ### meta
 key,value
-last_sync,2026-12-23 22:48
+last_sync,2026-12-23 22:53
 last_window,3 dni
-last_activity,tempo 5x5' (2026-12-22)
+last_activity,Siła (2026-12-23)
 
 ### wellness
 date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,sleep_secs,sleep_score,sleep_quality,avg_sleeping_hr
@@ -269,7 +269,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-12-20,33.35423,37.662663,-1.1637459,,44,74,,24240,72,3,
 2026-12-21,32.56946,35.444492,-1.136364,,42,90,,26460,82,2,
 2026-12-22,33.14427,38.314007,-0.66259,,43,80,,30780,82,2,
-2026-12-23,32.364445,33.213566,-1.2116776,,45,86,,25440,79,3,
+2026-12-23,32.364445,39.07094,-1.2116776,,45,86,,25440,79,3,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
@@ -835,6 +835,7 @@ i226063020,2026-12-21T20:17:59,Siła,WeightTraining,,4969,95,140,21,,
 i226063020,2026-12-21T20:17:59,Siła,WeightTraining,,4969,95,140,21,,
 i226527810,2026-12-22T19:20:44,tempo 5x5',VirtualRun,8933.43,2983,149,165,57,161.83847,
 i226527810,2026-12-22T19:20:44,tempo 5x5',VirtualRun,8933.43,2983,149,165,57,161.83847,
+i227022896,2026-12-23T21:19:37,Siła,WeightTraining,,5547,117,174,44,,
 
 ### intervals
 date,activity_id,interval_id,interval_no,type,distance_m,duration_s,avg_hr,max_hr,avg_cadence_spm,avg_speed_ms,zone,intensity,start_time,end_time,elevation_gain_m,avg_gradient,group_id
