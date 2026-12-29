@@ -1,6 +1,6 @@
 ### meta
 key,value
-last_sync,2026-12-29 08:23
+last_sync,2026-12-29 08:28
 last_window,3 dni
 last_activity,Bychawa Bieganie (2026-12-27)
 
@@ -275,7 +275,7 @@ date,ctl_fitness,atl_fatigue,ramp_rate,weight_kg,resting_hr,hrv_rmssd,hrv_sdnn,s
 2026-12-26,32.155384,36.236492,0.31061935,,44,83,,27780,74,3,
 2026-12-27,33.65754,44.192337,0.3033104,,44,93,,31190,83,2,
 2026-12-28,32.865635,38.30936,0.2961731,,46,95,,25380,79,3,
-2026-12-29,32.09236,33.209538,-1.0519104,,43,,,,,,
+2026-12-29,32.09236,33.209538,-1.0519104,,43,93,,27960,89,2,
 
 ### activities
 activity_id,date,name,sport,distance_m,duration_s,avg_hr,max_hr,training_load,avg_cadence_spm,elevation_gain_m
