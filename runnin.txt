@@ -1,7 +1,7 @@
 ### meta
 key,value
-last_sync,2027-01-01 12:52
-last_window,430 dni
+last_sync,2027-01-01 12:53
+last_window,3 dni
 last_activity,Siła (2026-12-31)
 
 ### wellness
